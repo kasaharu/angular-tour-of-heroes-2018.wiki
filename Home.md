@@ -12,3 +12,4 @@ $ angular-cli-ghpages
 ```
 
 **ページ**
+* https://kasaharu.github.io/angular-tour-of-heroes/
